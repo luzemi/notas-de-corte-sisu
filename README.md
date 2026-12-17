@@ -15,6 +15,10 @@ Planilhas oficiais publicadas pelo Ministério da Educação na página de docum
 
 Nós só juntamos as três planilhas por curso, ficamos com a modalidade de **ampla concorrência** e tiramos colunas que não ajudam na consulta. Nenhum número foi estimado ou inventado.
 
+## Correção em 17/12/2026
+
+A coluna `nota_corte_2024` trazia, em 971 linhas, o corte de outro turno ou campus do mesmo curso. Agora cada linha compara o mesmo curso, turno e campus. Também corrigimos os pesos de 3 linhas. Se você baixou antes desta data, baixe de novo.
+
 ## Colunas
 
 | Coluna | O que é |
